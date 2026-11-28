@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated_pt": "2026-11-27 14:48 PT",
-    "next_update_pt": "2026-11-28 14:48 PT",
+    "last_updated_pt": "2026-11-28 13:45 PT",
+    "next_update_pt": "2026-11-29 13:45 PT",
     "sources_ok": [
       "bpa_mix",
       "caiso",
@@ -12,124 +12,124 @@
   "basins": [
     {
       "name": "Upper Columbia (US)",
-      "pct_median": 75,
+      "pct_median": 72,
       "pct_basis": "daily_median",
-      "swe_in": 2.1,
-      "delta_7d": 31.8,
+      "swe_in": 1.9,
+      "delta_7d": 32.8,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Pend Oreille",
       "pct_median": 64,
       "pct_basis": "daily_median",
-      "swe_in": 2.3,
-      "delta_7d": 4.7,
+      "swe_in": 2.5,
+      "delta_7d": 4.8,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Yakima",
-      "pct_median": 73,
+      "pct_median": 67,
       "pct_basis": "daily_median",
-      "swe_in": 2.5,
-      "delta_7d": 16.4,
+      "swe_in": 2.7,
+      "delta_7d": 13.2,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Clearwater",
-      "pct_median": 38,
+      "pct_median": 44,
       "pct_basis": "daily_median",
-      "swe_in": 1.9,
-      "delta_7d": 10.9,
+      "swe_in": 2.3,
+      "delta_7d": 16.6,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Salmon",
-      "pct_median": 62,
+      "pct_median": 80,
       "pct_basis": "daily_median",
-      "swe_in": 2.1,
-      "delta_7d": 0.4,
+      "swe_in": 2.8,
+      "delta_7d": 22.4,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Upper Snake",
-      "pct_median": 48,
+      "pct_median": 67,
       "pct_basis": "daily_median",
-      "swe_in": 1.8,
-      "delta_7d": -1.2,
+      "swe_in": 2.5,
+      "delta_7d": 14.0,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Lower Snake",
-      "pct_median": 86,
+      "pct_median": 81,
       "pct_basis": "daily_median",
-      "swe_in": 1.9,
-      "delta_7d": -7.8,
+      "swe_in": 2.3,
+      "delta_7d": -8.7,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Owyhee",
       "pct_median": 97,
       "pct_basis": "daily_median",
-      "swe_in": 1.7,
-      "delta_7d": -31.8,
+      "swe_in": 1.9,
+      "delta_7d": -21.3,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Lower Columbia",
-      "pct_median": 10,
+      "pct_median": 8,
       "pct_basis": "daily_median",
-      "swe_in": 0.4,
-      "delta_7d": -12.0,
+      "swe_in": 0.3,
+      "delta_7d": -9.8,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Northern Sierra (Feather)",
-      "pct_median": 335,
+      "pct_median": 269,
       "pct_basis": "daily_median",
-      "swe_in": 6.7,
-      "delta_7d": -109.0,
+      "swe_in": 6.6,
+      "delta_7d": -164.2,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     },
     {
       "name": "Southern Sierra (San Joaq.)",
-      "pct_median": 257,
+      "pct_median": 235,
       "pct_basis": "daily_median",
       "swe_in": 5.4,
-      "delta_7d": -158.4,
+      "delta_7d": -180.4,
       "season_status": "active_snowpack",
-      "as_of": "2026-11-26"
+      "as_of": "2026-11-27"
     }
   ],
   "wsf": {},
   "bpa_mix": {
-    "hydro_pct": 62,
-    "wind_pct": 13,
-    "thermal_pct": 25
+    "hydro_pct": 68,
+    "wind_pct": 6,
+    "thermal_pct": 26
   },
   "usace": [
     {
       "project": "Lower Granite",
       "discharge_kcfs": 0.9,
       "forebay_ft": null,
-      "as_of": "2026-11-27"
+      "as_of": "2026-11-28"
     }
   ],
   "caiso": {
-    "hydro_mw": 1371,
+    "hydro_mw": 1419,
     "hydro_share_pct": 8,
     "sp15_da": null,
     "history": [],
-    "as_of": "2026-11-27"
+    "as_of": "2026-11-28"
   },
   "archive": [
     {
