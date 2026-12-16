@@ -1,11 +1,10 @@
 {
   "meta": {
-    "last_updated_pt": "2026-12-15 03:34 PT",
-    "next_update_pt": "2026-12-16 03:34 PT",
+    "last_updated_pt": "2026-12-15 23:19 PT",
+    "next_update_pt": "2026-12-16 23:19 PT",
     "sources_ok": [
       "bpa_mix",
       "caiso",
-      "usace",
       "basins"
     ]
   },
@@ -15,7 +14,7 @@
       "pct_median": 81,
       "pct_basis": "daily_median",
       "swe_in": 4.0,
-      "delta_7d": -3.7,
+      "delta_7d": -5.7,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
@@ -24,16 +23,16 @@
       "pct_median": 78,
       "pct_basis": "daily_median",
       "swe_in": 4.9,
-      "delta_7d": 9.4,
+      "delta_7d": 7.5,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
     {
       "name": "Yakima",
-      "pct_median": 65,
+      "pct_median": 66,
       "pct_basis": "daily_median",
-      "swe_in": 5.9,
-      "delta_7d": 3.3,
+      "swe_in": 5.6,
+      "delta_7d": 6.6,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
@@ -42,7 +41,7 @@
       "pct_median": 58,
       "pct_basis": "daily_median",
       "swe_in": 4.9,
-      "delta_7d": 15.5,
+      "delta_7d": 11.6,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
@@ -51,7 +50,7 @@
       "pct_median": 76,
       "pct_basis": "daily_median",
       "swe_in": 4.5,
-      "delta_7d": 5.1,
+      "delta_7d": 3.0,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
@@ -60,25 +59,25 @@
       "pct_median": 84,
       "pct_basis": "daily_median",
       "swe_in": 5.0,
-      "delta_7d": 4.4,
+      "delta_7d": 2.1,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
     {
       "name": "Lower Snake",
-      "pct_median": 123,
+      "pct_median": 109,
       "pct_basis": "daily_median",
-      "swe_in": 4.3,
-      "delta_7d": 56.1,
+      "swe_in": 4.2,
+      "delta_7d": 37.7,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
     {
       "name": "Owyhee",
-      "pct_median": 72,
+      "pct_median": 69,
       "pct_basis": "daily_median",
       "swe_in": 3.2,
-      "delta_7d": 8.9,
+      "delta_7d": 5.9,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
@@ -87,7 +86,7 @@
       "pct_median": 62,
       "pct_basis": "daily_median",
       "swe_in": 2.9,
-      "delta_7d": 51.4,
+      "delta_7d": 53.9,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
@@ -96,7 +95,7 @@
       "pct_median": 128,
       "pct_basis": "daily_median",
       "swe_in": 7.6,
-      "delta_7d": -54.5,
+      "delta_7d": -50.9,
       "season_status": "active_snowpack",
       "as_of": "2026-12-14"
     },
@@ -112,30 +111,17 @@
   ],
   "wsf": {},
   "bpa_mix": {
-    "hydro_pct": 64,
-    "wind_pct": 15,
-    "thermal_pct": 21
+    "hydro_pct": 67,
+    "wind_pct": 11,
+    "thermal_pct": 22
   },
-  "usace": [
-    {
-      "project": "Lower Granite",
-      "discharge_kcfs": 1.4,
-      "forebay_ft": null,
-      "as_of": "2026-12-15"
-    },
-    {
-      "project": "The Dalles",
-      "discharge_kcfs": 111.0,
-      "forebay_ft": null,
-      "as_of": "2026-12-15"
-    }
-  ],
+  "usace": [],
   "caiso": {
-    "hydro_mw": 1366,
-    "hydro_share_pct": 8,
+    "hydro_mw": 1333,
+    "hydro_share_pct": 7,
     "sp15_da": null,
     "history": [],
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
   },
   "archive": [
     {
